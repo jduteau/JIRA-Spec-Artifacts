@@ -95020,9 +95020,6 @@ defaultWorkgroup="ph">-->
       <version code="current" url="https://build.fhir.org/ig/HL7/Vulcan-schedule-ig"/>
       <version code="2.0.0-snapshot"
                url="http://hl7.org/fhir/uv/vulcan-schedule/2.0.0-202608-snapshot"/>
-      <version code="2.0.0"
-               deprecated="true"
-               url="http://hl7.org/fhir/uv/vulcan-schedule/2.0.0"/>
       <version code="2.0.0-ballot"
                deprecated="true"
                url="http://hl7.org/fhir/uv/vulcan-schedule/2026May"/>
@@ -95032,6 +95029,9 @@ defaultWorkgroup="ph">-->
       <version code="1.0.0-ballot"
                deprecated="true"
                url="http://hl7.org/fhir/uv/vulcan-schedule/2023Jan"/>
+      <version code="2.0.0"
+               deprecated="true"
+               url="http://hl7.org/fhir/uv/vulcan-schedule/2.0.0"/>
       <version code="0.1" deprecated="true"/>
       <artifactPageExtension value="-definitions"/>
       <artifactPageExtension value="-examples"/>
